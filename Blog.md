@@ -49,7 +49,7 @@ Het leek me leuk om zo het gevoel van een lied te visualiseren.
 <img width="500" alt="Screenshot 2022-11-14 at 20 11 49" src="https://user-images.githubusercontent.com/91562795/201745541-ab3074e3-6a0b-4405-9b99-5ccf31a8787d.png">
 
 
-## Pitch
+## Pitch 1
 
 Het laatste wat ik deze week deed was mijn concept bundelen in een kort maar krachtige pitch.
 
@@ -115,6 +115,8 @@ Na alle deliverables verzamelt te hebben kon ik **zondag** mijn pitch gaan opste
 # Dinsdag 22/11
 
 Ik merkte dat ik heel wat details vergat of niet vermelde door mijn git wiki wekelijks aan te vullen. Daarom heb ik besloten om vanaf vandaag, dinsdag 22/11, mijn git wiki dagelijks aan te vullen. 
+
+## Peerpitch 2
 
 Vandaag was het pitchdag. Deze keer was het voor alle studenten met dezelfde klant en een aantal leerkrachten. De pitch gaat ook wat dieper in op het concept en we hadden de kans om onze voortgang (experiments, styleboards, motionboards) te laten zien. De pitch zelf verliep vlot. Toch kreeg ik heel wat kritische vragen waar ik veel heb uit geleerd.
 
