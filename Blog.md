@@ -54,13 +54,14 @@ Het leek me leuk om zo het gevoel van een lied te visualiseren.
 Het laatste wat ik deze week deed was mijn concept bundelen in een kort maar krachtige pitch.
 
 
-# Week 1 (14/11 - 20/11)
+# Week 2 (14/11 - 20/11)
 
 ## Peerpitch
 
 Eerst wat maandag op de agenda stond was de peer pitch. Dit was een moment waar ik mijn concept voor de eerste keer met mijn medestudenten kon delen. Het was ook een soort van ‘generale repetitie’ voordat het concept werd doorgepitcht naar de klant. De feedback van mijn mede studenten gebeurde in rondes. Om de beurt legde ik mijn concept uit en kreeg ik persoonlijke feedback. 
-
 Deze feedback heb ik gebundeld. Hierna maakte ik de nodige aanpassingen om dan later die dag nog mijn conceptslides en pitch in video formaat door te sturen naar Pieter. 
+
+<img width="552" alt="Screenshot 2022-11-23 at 10 56 56" src="https://user-images.githubusercontent.com/91562795/203518093-73577aca-6c19-47d1-8e24-1c770a7197c1.png">
 
 ## Coachmoment
 
@@ -71,13 +72,33 @@ Dit heb ik ook meteen gedaan. Omdat Pieter niet direct van zich liet horen hem i
 ## Contentbepaling
 
 Vanaf vrijdag begon ik mijn deliverables te verzamelen voor de pitch van dinsdag. Mijn style- en motionboards had ik al, dus ik begon aan mijn content bepaling.
-Bij de content bepaling brainstormde ik naar mogelijke features voor mijn visuals en mobiele app. Deze plaatste ik later in een …. om de goede ideeën van de slechte te filteren. Hierna maakte ik mijn finale content voor mijn concept op. 
+Bij de content bepaling brainstormde ik naar mogelijke features voor mijn visuals en mobiele app. Daarna deed ik aan card sorting om de goede ideeën van de slechte te filteren. Hierna maakte ik mijn finale content voor mijn concept op. 
+
+<img width="500" alt="Screenshot 2022-11-23 at 11 02 58" src="https://user-images.githubusercontent.com/91562795/203519211-1e84bf78-4d80-44be-98b3-2184c9eea72b.png">
+
+***
+
 
 
 ## Lo-fi wireframes
 
+Na de finale content bepaald te hebben kon ik deze gieten in lo-fi wireframes.
+
+<img width="500" alt="Screenshot 2022-11-23 at 11 07 26" src="https://user-images.githubusercontent.com/91562795/203520138-00cd254f-6609-42e3-860d-9e9cccc6e35e.png">
+
+***
+
+
+## Styleframes
+
+Omdat motion graphics een heel groot deel van mijn project zijn, besloot ik om twee styleframes te maken in de stijl van mijn motionboard. Mijn visuals zijn reactive op geluid dus dat hield ik in mijn achterhoofd. Ik gebruikte illustrator voor het maken van de composities en photoshop voor de texturing en blur effects. 
+
+<img width="512" alt="Screenshot 2022-11-23 at 11 06 47" src="https://user-images.githubusercontent.com/91562795/203520028-2ea43f36-a1d4-4557-b0fe-8e4c31cee867.png">
+
 
 ## Pitch presentatie
+
+Na alle deliverables verzamelt te hebben kon ik mijn pitch gaan opstellen. Het was belangrijk dat deze niet hetzelfde was als die van vorige week. Hier zou het meer diepgaand over het concept gaan met eventueel al wat design/motion voorstellen. Ook moesten we het hebben over de feedback van de klant, de pros en cons, en wat de volgende stappen zullen zijn.
 
 
 
