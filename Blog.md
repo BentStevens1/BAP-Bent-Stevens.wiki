@@ -65,14 +65,14 @@ Deze feedback heb ik gebundeld. Hierna maakte ik de nodige aanpassingen om dan l
 
 ## Coachmoment
 
-Woensdag had ik mijn eerste consult met Wouter, mijn coach. Hier vertelde ik wat ik reeds had gedaan en hoe ver ik stond met mijn deliverables. We plande ook direct alle volgende contactmomenten in. Hij vroeg me om een gedetailleerde planning op te stellen. Andere feedback dat ik hier kreeg was om alles goed met Pieter van het Wilde Westen te overleggen naar mate de haalbaarheid.
+Woensdag had ik mijn eerste consult met Wouter, mijn coach. Hier vertelde ik wat ik reeds had gedaan en hoe ver ik stond met mijn deliverables. We plande ook direct alle volgende contactmomenten in. Hij vroeg me om een gedetailleerde planning op te stellen. Andere feedback dat ik kreeg was om alles goed met Pieter van het Wilde Westen te overleggen naar mate de haalbaarheid.
 
 Dit heb ik ook meteen gedaan. Omdat Pieter niet direct van zich liet horen hem ik hem opgebeld. We besloten om donderdag fysiek af te spreken om dan samen eens over het concept te gaan. De goedkeuring van Pieter was cruciaal omdat mijn project heel wat te maken heeft met externe factoren. Zo was ik niet zeker of het geluid en projecties haalbaar waren binnen de ruimte die we toegewezen kregen. 
 
 ## Contentbepaling
 
-Vanaf vrijdag begon ik mijn deliverables te verzamelen voor de pitch van dinsdag. Mijn style- en motionboards had ik al, dus ik begon aan mijn content bepaling.
-Bij de content bepaling brainstormde ik naar mogelijke features voor mijn visuals en mobiele app. Daarna deed ik aan card sorting om de goede ideeën van de slechte te filteren. Hierna maakte ik mijn finale content voor mijn concept op. 
+Vrijdag begon ik mijn deliverables te verzamelen voor de pitch van dinsdag. Mijn style- en motionboards had ik al, dus ik begon aan mijn content bepaling.
+Bij de content bepaling brainstormde ik naar mogelijke features voor mijn visuals en mobiele app. Daarna gebruikte ik card sorting om de goede ideeën van de slechte te filteren. Hierna maakte ik mijn finale content voor mijn concept op. 
 
 <img width="500" alt="Screenshot 2022-11-23 at 11 02 58" src="https://user-images.githubusercontent.com/91562795/203519211-1e84bf78-4d80-44be-98b3-2184c9eea72b.png">
 
@@ -82,7 +82,7 @@ Bij de content bepaling brainstormde ik naar mogelijke features voor mijn visual
 
 ## Lo-fi wireframes
 
-Na de finale content bepaald te hebben kon ik deze gieten in lo-fi wireframes.
+Na de finale content bepaald te hebben kon ik deze gieten in lo-fi wireframes van de app.
 
 <img width="500" alt="Screenshot 2022-11-23 at 11 07 26" src="https://user-images.githubusercontent.com/91562795/203520138-00cd254f-6609-42e3-860d-9e9cccc6e35e.png">
 
@@ -98,7 +98,7 @@ Omdat motion graphics een heel groot deel van mijn project zijn, besloot ik om t
 
 ## Pitch presentatie
 
-Na alle deliverables verzamelt te hebben kon ik mijn pitch gaan opstellen. Het was belangrijk dat deze niet hetzelfde was als die van vorige week. Hier zou het meer diepgaand over het concept gaan met eventueel al wat design/motion voorstellen. Ook moesten we het hebben over de feedback van de klant, de pros en cons, en wat de volgende stappen zullen zijn.
+Na alle deliverables verzamelt te hebben kon ik mijn pitch gaan opstellen. Het was belangrijk dat deze niet hetzelfde was als die van vorige week. Hier zou het meer diepgaand over het concept moeten gaan met eventueel al wat design/motion voorstellen. Ook moesten we het hebben over de feedback van de klant, de pros en cons, en wat de volgende stappen zullen zijn.
 
 
 
