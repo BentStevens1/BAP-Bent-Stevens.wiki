@@ -112,6 +112,23 @@ Omdat motion graphics een heel groot deel van mijn project zijn, besloot ik om t
 Na alle deliverables verzamelt te hebben kon ik **zondag** mijn pitch gaan opstellen. Het was belangrijk dat deze niet hetzelfde was als die van vorige week. Hier zou het meer diepgaand over het concept moeten gaan met eventueel al wat design/motion voorstellen. Ook moesten we het hebben over de feedback van de klant, de pros en cons, en wat de volgende stappen zullen zijn.
 
 
+# Dinsdag 22/11
+
+Ik merkte dat ik heel wat details vergat of niet vermelde door mijn git wiki wekelijks aan te vullen. Daarom heb ik besloten om vanaf vandaag, dinsdag 22/11, mijn git wiki dagelijks aan te vullen. 
+
+Vandaag was het pitchdag. Deze keer was het voor alle studenten met dezelfde klant en een aantal leerkrachten. De pitch gaat ook wat dieper in op het concept en we hadden de kans om onze voortgang (experiments, styleboards, motionboards) te laten zien. De pitch zelf verliep vlot. Toch kreeg ik heel wat kritische vragen waar ik veel heb uit geleerd.
+
+### Feedback:
+
+* Waarom heb je andere stijl van app en visuals? Je maakt het jezelf moeilijk
+* Je concept is niet erg flexibel, er bestaan andere tools om sound visuals te creëren (niet 'hard coded' in after effects)
+* Hoe ga je mensen laten zingen, heel risicovol 
+* Hoe maak je de stap kleiner om mensen aan te moedigen om deel te nemen
+* Let op met je projecties, deze moet duidelijk zichtbaar zijn
+
+Uit deze feedback heb ik mijn concept terug in twijfel getrokken. Ik maak het me soms zelf te moeilijk. Daardoor heb ik besloten om de stijl van visuals door te trekken naar de app. Ook ga ik donderdag wat diepgaandere vragen stellen aan Pieter. Tijdens de pitch werd het ons duidelijk dat Pieter heel rap tevreden is. Dat is niet altijd positief. Ik ga mezelf ook kritischer opstellen tegenover mijn eigen concept. 
+
+
 
 
 
