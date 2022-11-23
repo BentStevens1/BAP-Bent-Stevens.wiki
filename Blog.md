@@ -129,6 +129,9 @@ Vandaag was het pitchdag. Deze keer was het voor alle studenten met dezelfde kla
 Uit deze feedback heb ik mijn concept terug in twijfel getrokken. Ik maak het me soms zelf te moeilijk. Daardoor heb ik besloten om de stijl van visuals door te trekken naar de app. Ook ga ik donderdag wat diepgaandere vragen stellen aan Pieter. Tijdens de pitch werd het ons duidelijk dat Pieter heel rap tevreden is. Dat is niet altijd positief. Ik ga mezelf ook kritischer opstellen tegenover mijn eigen concept. 
 
 
+# Woensdag 23/11
+
+
 
 
 
