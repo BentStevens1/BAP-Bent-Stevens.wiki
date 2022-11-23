@@ -58,20 +58,31 @@ Het laatste wat ik deze week deed was mijn concept bundelen in een kort maar kra
 
 ## Peerpitch
 
-Eerst wat maandag op de agenda stond was de peer pitch. Dit was een moment waar ik mijn concept voor de eerste keer met mijn medestudenten kon delen. Het was ook een soort van ‘generale repetitie’ voordat het concept werd doorgepitcht naar de klant. De feedback van mijn mede studenten gebeurde in rondes. Om de beurt legde ik mijn concept uit en kreeg ik persoonlijke feedback. 
+Eerst wat **maandag** op de agenda stond was de peer pitch. Dit was een moment waar ik mijn concept voor de eerste keer met mijn medestudenten kon delen. Het was ook een soort van ‘generale repetitie’ voordat het concept werd doorgepitcht naar de klant. De feedback van mijn mede studenten gebeurde in rondes. Om de beurt legde ik mijn concept uit en kreeg ik persoonlijke feedback. 
 Deze feedback heb ik gebundeld. Hierna maakte ik de nodige aanpassingen om dan later die dag nog mijn conceptslides en pitch in video formaat door te sturen naar Pieter. 
+
+### Feedback studenten 
+
+De feedback die ik vooral kreeg waren dingen die ik nog moesten vragen aan Pieter.
+
+* "Concerns with the noise of the people singing when a band is playing"
+* "Let op van het geluid van het DAK, zodat beide elkaar niet verstoren"
+* "Goed uitplannen screen locaties"
+* "Design styles have to match"
+* "App design can be edgier"
+* "Duidelijk aan klant communiceren wat je gaat indienen que development"
 
 <img width="552" alt="Screenshot 2022-11-23 at 10 56 56" src="https://user-images.githubusercontent.com/91562795/203518093-73577aca-6c19-47d1-8e24-1c770a7197c1.png">
 
 ## Coachmoment
 
-Woensdag had ik mijn eerste consult met Wouter, mijn coach. Hier vertelde ik wat ik reeds had gedaan en hoe ver ik stond met mijn deliverables. We plande ook direct alle volgende contactmomenten in. Hij vroeg me om een gedetailleerde planning op te stellen. Andere feedback dat ik kreeg was om alles goed met Pieter van het Wilde Westen te overleggen naar mate de haalbaarheid.
+**Woensdag** had ik mijn eerste consult met Wouter, mijn coach. Hier vertelde ik wat ik reeds had gedaan en hoe ver ik stond met mijn deliverables. We plande ook direct alle volgende contactmomenten in. Hij vroeg me om een gedetailleerde planning op te stellen. Andere feedback dat ik kreeg was om alles goed met Pieter van het Wilde Westen te overleggen naar mate de haalbaarheid.
 
-Dit heb ik ook meteen gedaan. Omdat Pieter niet direct van zich liet horen hem ik hem opgebeld. We besloten om donderdag fysiek af te spreken om dan samen eens over het concept te gaan. De goedkeuring van Pieter was cruciaal omdat mijn project heel wat te maken heeft met externe factoren. Zo was ik niet zeker of het geluid en projecties haalbaar waren binnen de ruimte die we toegewezen kregen. 
+Dit heb ik ook meteen gedaan. Omdat Pieter niet direct van zich liet horen hem ik hem opgebeld. We besloten om **donderdag** fysiek af te spreken om dan samen eens over het concept te gaan. De goedkeuring van Pieter was cruciaal omdat mijn project heel wat te maken heeft met externe factoren. Zo was ik niet zeker of het geluid en projecties haalbaar waren binnen de ruimte die we toegewezen kregen. 
 
 ## Contentbepaling
 
-Vrijdag begon ik mijn deliverables te verzamelen voor de pitch van dinsdag. Mijn style- en motionboards had ik al, dus ik begon aan mijn content bepaling.
+Vanaf **vrijdag** begon ik mijn deliverables te verzamelen voor de pitch van dinsdag. Mijn style- en motionboards had ik al, dus ik begon aan mijn content bepaling.
 Bij de content bepaling brainstormde ik naar mogelijke features voor mijn visuals en mobiele app. Daarna gebruikte ik card sorting om de goede ideeën van de slechte te filteren. Hierna maakte ik mijn finale content voor mijn concept op. 
 
 <img width="500" alt="Screenshot 2022-11-23 at 11 02 58" src="https://user-images.githubusercontent.com/91562795/203519211-1e84bf78-4d80-44be-98b3-2184c9eea72b.png">
@@ -98,7 +109,7 @@ Omdat motion graphics een heel groot deel van mijn project zijn, besloot ik om t
 
 ## Pitch presentatie
 
-Na alle deliverables verzamelt te hebben kon ik mijn pitch gaan opstellen. Het was belangrijk dat deze niet hetzelfde was als die van vorige week. Hier zou het meer diepgaand over het concept moeten gaan met eventueel al wat design/motion voorstellen. Ook moesten we het hebben over de feedback van de klant, de pros en cons, en wat de volgende stappen zullen zijn.
+Na alle deliverables verzamelt te hebben kon ik **zondag** mijn pitch gaan opstellen. Het was belangrijk dat deze niet hetzelfde was als die van vorige week. Hier zou het meer diepgaand over het concept moeten gaan met eventueel al wat design/motion voorstellen. Ook moesten we het hebben over de feedback van de klant, de pros en cons, en wat de volgende stappen zullen zijn.
 
 
 
