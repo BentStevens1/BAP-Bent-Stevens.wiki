@@ -54,4 +54,36 @@ Het leek me leuk om zo het gevoel van een lied te visualiseren.
 Het laatste wat ik deze week deed was mijn concept bundelen in een kort maar krachtige pitch.
 
 
+# Week 1 (14/11 - 20/11)
+
+## Peerpitch
+
+Eerst wat maandag op de agenda stond was de peer pitch. Dit was een moment waar ik mijn concept voor de eerste keer met mijn medestudenten kon delen. Het was ook een soort van ‘generale repetitie’ voordat het concept werd doorgepitcht naar de klant. De feedback van mijn mede studenten gebeurde in rondes. Om de beurt legde ik mijn concept uit en kreeg ik persoonlijke feedback. 
+
+Deze feedback heb ik gebundeld. Hierna maakte ik de nodige aanpassingen om dan later die dag nog mijn conceptslides en pitch in video formaat door te sturen naar Pieter. 
+
+## Coachmoment
+
+Woensdag had ik mijn eerste consult met Wouter, mijn coach. Hier vertelde ik wat ik reeds had gedaan en hoe ver ik stond met mijn deliverables. We plande ook direct alle volgende contactmomenten in. Hij vroeg me om een gedetailleerde planning op te stellen. Andere feedback dat ik hier kreeg was om alles goed met Pieter van het Wilde Westen te overleggen naar mate de haalbaarheid.
+
+Dit heb ik ook meteen gedaan. Omdat Pieter niet direct van zich liet horen hem ik hem opgebeld. We besloten om donderdag fysiek af te spreken om dan samen eens over het concept te gaan. De goedkeuring van Pieter was cruciaal omdat mijn project heel wat te maken heeft met externe factoren. Zo was ik niet zeker of het geluid en projecties haalbaar waren binnen de ruimte die we toegewezen kregen. 
+
+## Contentbepaling
+
+Vanaf vrijdag begon ik mijn deliverables te verzamelen voor de pitch van dinsdag. Mijn style- en motionboards had ik al, dus ik begon aan mijn content bepaling.
+Bij de content bepaling brainstormde ik naar mogelijke features voor mijn visuals en mobiele app. Deze plaatste ik later in een …. om de goede ideeën van de slechte te filteren. Hierna maakte ik mijn finale content voor mijn concept op. 
+
+
+## Lo-fi wireframes
+
+
+## Pitch presentatie
+
+
+
+
+
+
+
+
 
