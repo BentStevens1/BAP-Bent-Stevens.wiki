@@ -91,7 +91,7 @@ Bij de content bepaling brainstormde ik naar mogelijke features voor mijn visual
 
 
 
-## Lo-fi wireframes
+## Wireframes
 
 Na de finale content bepaald te hebben kon ik deze gieten in lo-fi wireframes van de app.
 
