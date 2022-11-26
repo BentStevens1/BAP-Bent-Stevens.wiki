@@ -133,6 +133,26 @@ Uit deze feedback heb ik mijn concept terug in twijfel getrokken. Ik maak het me
 
 # Woensdag 23/11
 
+Woensdag had ik het wekelijks contact met mijn coach. Wouter vroeg me wat ik had geleerd uit mijn pitch. Ik gaf hem een korte samenvatting van mijn insights. Het was tijd om even een paar stappen terug te nemen en mijn concept te optimaliseren. 
+
+In de namiddag deed ik wat motion experiments. De bedoeling is om sound en animatie te combineren in de visuals. Ik deed wat experimenten in after effects.
+
+Daarna was het tijd om even te focussen op mijn stage. Ik mailde en belde heel wat agencies. 
+
+# Donderdag 24/11
+
+Op donderdag heb ik mijn wekelijks contactmoment met Pieter. Ik vertelden hem mijn insights die volgde uit het pitchdeck. Hij ging akkoord met mijn aanpassingen. Hij zei me dat ik eerst moest focussen op een werkend prototype. Daarna kunnen we de verdere flow van de karaoke bespreken. 
+
+De rest van de dag werkte ik mijn wireframes uit. 
+
+# Vrijdag 25/11
+
+Op vrijdag begon ik aan het design van de app. Dit in dezelfde stijl als mijn motion visuals. Ik begon te experimenteren met point gradients. Voor de illustraties gebruikte ik basic shapes. Het grain-effect voegde ik toe later in photoshop. 
+
+
+<img width="658" alt="Screenshot 2022-11-26 at 14 22 23" src="https://user-images.githubusercontent.com/91562795/204091130-882c1c1f-94f9-4bd0-90c5-f0fd60daffda.png">
+
+
 
 
 
