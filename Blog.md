@@ -176,7 +176,29 @@ Omdat wit redelijk saai en plain was experimenteerde ik ook mat andere kleuren. 
 <img width="790" alt="Screenshot 2022-12-05 at 14 23 41" src="https://user-images.githubusercontent.com/91562795/205648427-4e5bc1ad-c854-4eeb-8689-f70dd935bb52.png">
 
 ## Uiteindelijk keuze
-Uiteindelijk besloot ik voor optie 1 te gaan. Dit geeft de meest afgewerkte look. Het trekt ook mooi de stijl van de achtergrond door.
+Uiteindelijk besloot ik voor **optie 1** te gaan. Dit geeft de meest afgewerkte look. Het trekt ook mooi de stijl van de achtergrond door.
+
+# Maandag 28/11
+
+De meest belangrijke functie van mijn app is kunnen stemmen op een lied. Dit zal in combinatie gebeuren met een geprojecteerde voting screen. De app zal er dus voor zorgen dat je op jouw favoriete lied kan stemmen. Omdat dit een heel belangrijk feature is binnen de app, moest deze perfect zijn. Op maandag begon ik dus aan het uitwerken en designen van deze feature.
+
+Ik ging werken met een Kahoot principe. Bij Kahoot kan je via je gsm stemmen op het overeenkomende antwoord, dit met visueel gelinkt door middel van een icoontje.
+
+<img width="790" alt="Screenshot 2022-12-05 at 14 35 16" src="https://user-images.githubusercontent.com/91562795/205650235-e401a6b6-2656-4170-8e59-e6d9e26a261a.png">
+
+# Dinsdag 29/11
+
+Dinsdag liet ik mijn app design even liggen voor wat het was. Al mijn belangrijkste schermen waren inmiddels al gedesigned op een paar details na. Omdat het stemsysteem niet zou werken zonder het bijhorende geprojecteerde votingscreen, begon ik aan een mockup in after effects. Dit zal ongeveer dezelfde layout hebben als het stemscherm in de app maar dan met extra animaties en uiteraard de verschillende liedjes. 
+
+Ik wou ervoor zorgen dat de gebruiker live een idee krijgt van welke song op kop staat (meeste stemmen). Ook moest het scherm interessant en dynamisch genoeg zijn aangezien deze voor zeker telkens een minuut geprojecteerd zal worden.
+
+<img width="695" alt="Screenshot 2022-12-05 at 14 48 57" src="https://user-images.githubusercontent.com/91562795/205653069-8032a2ec-70ca-4818-8e93-1cb550f8fdf3.png">
+
+_still van de animatie ^^_
+
+
+
+
 
 
 
