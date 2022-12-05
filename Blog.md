@@ -152,6 +152,32 @@ Op vrijdag begon ik aan het design van de app. Dit in dezelfde stijl als mijn mo
 
 <img width="658" alt="Screenshot 2022-11-26 at 14 22 23" src="https://user-images.githubusercontent.com/91562795/204091130-882c1c1f-94f9-4bd0-90c5-f0fd60daffda.png">
 
+# Zaterdag 26/11 - Zondag 27/11
+
+Het doel van dit weekend was om mijn flow van mijn wireframes helemaal om te zetten naar design. Ik experimenteerde met een kleurenpallet en verschillende functies binnen de app. Uiteindelijk besloot ik om voor paars te gaan. Ook maakte ik verschillende illustraties en koos ik de beste uit. Ik maakte 3 variaties qua user interface design omdat ik niet helemaal zeker was welke versie het beste zou werken voor een mobiele app. Alle versies zijn heel gelijkaardig maar zijn toch uit verschillende kleuren componenten opgebouwd.
+
+## Versie 1
+
+De eerste versie is het meeste experimenteel. Hier trok ik de gradients helemaal door binnen het design van de app. Het geeft mooi samensmeltend gevoel.
+
+<img width="790" alt="Screenshot 2022-12-05 at 14 25 18" src="https://user-images.githubusercontent.com/91562795/205648319-2c3ca30f-1713-4afc-ab74-145f3247b8f5.png">
+
+## Versie 2 
+
+Omdat ik niet zeker was dat alles duidelijk zou zijn, maakte ik een tweede versie. Hierin liet ik de gradients gedeeltelijk vallen. Ik verving bepaalde elementen van de ui met een gewone witte achtergrond. 
+
+<img width="790" alt="Screenshot 2022-12-05 at 14 23 32" src="https://user-images.githubusercontent.com/91562795/205648395-f2458ae9-5bfc-4c3e-a848-63d4cc88c32c.png">
+
+
+## Versie 3
+
+Omdat wit redelijk saai en plain was experimenteerde ik ook mat andere kleuren. Hierin gaf ik deze elementen met een paarse kleur.
+
+<img width="790" alt="Screenshot 2022-12-05 at 14 23 41" src="https://user-images.githubusercontent.com/91562795/205648427-4e5bc1ad-c854-4eeb-8689-f70dd935bb52.png">
+
+## Uiteindelijk keuze
+Uiteindelijk besloot ik voor optie 1 te gaan. Dit geeft de meest afgewerkte look. Het trekt ook mooi de stijl van de achtergrond door.
+
 
 
 
