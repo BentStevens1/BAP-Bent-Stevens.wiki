@@ -194,8 +194,78 @@ Ik wou ervoor zorgen dat de gebruiker live een idee krijgt van welke song op kop
 
 <img width="695" alt="Screenshot 2022-12-05 at 14 48 57" src="https://user-images.githubusercontent.com/91562795/205653069-8032a2ec-70ca-4818-8e93-1cb550f8fdf3.png">
 
-_still van de animatie ^^_
+_^^ still van de animatie ^^_
 
+# Woensdag 30/11
+
+Karaoke time! Een karaoke is natuurlijk geen karaoke zonder lyrics. Omdat er geen tool bestaat die lyrics voor jouw motion project genereert, moet ik deze zelf manueel gaan maken. Deze woensdag was dan ook volledig hierop gericht. De eerste paar uur deed ik wat research naar de beschikbare tools en opties. Ik bekeek heel wat after effects tutorials om da meest effeciente manier te vinden om mijn eigen lyrics te animeren. Bij een karaoke is het noodzakelijk om woord per woord te laten 'oplichten' zodat je het de user/zanger het zo makkelijk mogelijk maakt om met het lied mee te zingen. 
+
+## Wekelijks coachgesprek
+
+Ook had ik die dag mijn wekelijks opvolgmoment met Wouter. We gingen over mijn weekly reflection en ik kon een aantal vragen stellen omtrent het testen van mijn app. 
+
+# Donderdag 1/12
+
+Deze donderdag was een grote feedback dag. Het was expertloket en ik had geboekt bij drie docenten. Omdat ik al heel wat design had voor mijn app boekte ik een consult bij Frederick en Ellen. Ook had ik nog vragen over het testen van mijn applicatie en daarvoor ging ik naar Cami.
+
+## Algemene feedback **design** app
+
+Ellen:
+
+* introscherm (app) meer context geven
+* paars overheerst
+* bepaald vote scherm overbodig
+* rap verloren binnen de app —> door eentonige kleur
+
+Frederick:
+
+* tweede kleur introduceren
+* meer microanimaties binnen de app
+* animaties mogen zotter (voting screen projectie)
+* voor de rest eens met ellen
+
+De rest van de dag bundelde ik mijn feedback en begon te denken naar aanpassingen. 
+
+
+
+
+## Algemene feedback over **testing**
+
+Cami:
+
+* onmogelijk om te testen op locatie voor zelfde publiek
+* kleine delen testen
+* rekening houden met alle scenarios
+* delen ‘voorspellen’
+
+
+
+
+# Vrijdag 2/12
+
+Het ging niet echt die dag. Ik besloot om eens een dag niks te doen. 
+
+Zaterdag 2/12 - Zondag 3/12
+
+Donderdag kreeg ik heel wat feedback op het expertloket. Het doel was om dit weekend al deze feedback te verwerken en mijn app aan te passen. Zaterdag was een moeilijke dag. Op design vlak kwam de eentonige kleur vaak terug. Ik zocht dus naar een tweede kleur voor mijn design. Dit was moeilijker dan gedacht. Ik wou ook heel het design niet omgooien en opnieuw beginnen. Heel zaterdag was ik met kleuren bezig. Heel wat experiment en layout aanpassingen. Maar niets werkte goed. 
+
+![Screenshot 2022-12-05 at 16 05 10](https://user-images.githubusercontent.com/91562795/205670512-42ee830a-d28c-4202-aec1-c5a56bc7d966.png)
+
+_^^ mislukte kleuraanpassingen ^^_
+
+
+
+***
+
+
+Ik nam een stapje terug en dacht aan een andere aanpak. Nog een feedback puntje was dat je makkelijk verloren liep binnen de applicatie. Dit was ook een gevolg van die eentonige kleur. Ik besloot om verschillende schermen een andere kleur gradient te geven in plaats van de tekst zelf. Dit zou ook goed werken in combinatie met de stemschermen. 
+
+
+***
+
+![Screenshot 2022-12-05 at 16 06 55](https://user-images.githubusercontent.com/91562795/205670957-00e9bbe2-cecb-40db-992f-a85d25dfce32.png)
+
+Omdat maandag mijn pitch was voor de expert design, heb ik grotendeels mijn zondag hieraan gespendeerd.
 
 
 
