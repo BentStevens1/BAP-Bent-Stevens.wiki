@@ -245,7 +245,7 @@ Cami:
 
 Het ging niet echt die dag. Ik besloot om eens een dag niks te doen. 
 
-Zaterdag 2/12 - Zondag 3/12
+# Zaterdag 2/12 - Zondag 3/12
 
 Donderdag kreeg ik heel wat feedback op het expertloket. Het doel was om dit weekend al deze feedback te verwerken en mijn app aan te passen. Zaterdag was een moeilijke dag. Op design vlak kwam de eentonige kleur vaak terug. Ik zocht dus naar een tweede kleur voor mijn design. Dit was moeilijker dan gedacht. Ik wou ook heel het design niet omgooien en opnieuw beginnen. Heel zaterdag was ik met kleuren bezig. Heel wat experiment en layout aanpassingen. Maar niets werkte goed. 
 
