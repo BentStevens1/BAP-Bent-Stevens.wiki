@@ -269,7 +269,7 @@ Omdat maandag mijn pitch was voor de expert design, heb ik grotendeels mijn zond
 
 # Dinsdag 6/12
 
-Dinsdag begon ik te werken aan mijn votingscreen omdat mijn eerste versie niet echt goed was. Ook hier introduceerde ik de verschillende kleuren en experimenteerde met fotos van artiesten. Ik vond het moeilijk om de kleuren goed te kunnen laten matchen. 
+Dinsdag begon ik te werken aan mijn votingscreen omdat mijn eerste versie niet echt goed was. Ook hier introduceerde ik de verschillende kleuren en experimenteerde met fotos van artiesten. Ik vond het moeilijk om de kleuren goed te kunnen laten matchen. Zeer overtuigd was ik nog steeds niet.
 
 ![Frame 8](https://user-images.githubusercontent.com/91562795/208964673-bb1ac316-54ca-4b2a-a098-08b141ab88cc.png)
 
@@ -280,11 +280,11 @@ Dinsdag begon ik te werken aan mijn votingscreen omdat mijn eerste versie niet e
 
 # Woensdag 7/12
 
-Woensdag was de dag voor het testing moment. Daarom wou ik al wat lyrics experimenten tonen. Ik animeerde een deel van de tekst van Just the two of us en testte het prototype op mijn gsm. Ook
+Woensdag was de dag voor het testing moment. Daarom wou ik al wat lyrics experimenten tonen. Ik animeerde een deel van de tekst van Just the two of us en testte het prototype op mijn gsm. Ook ging ik over de flow en bereidde ik het testing moment voor.
 
 # Donderdag 8/12
 
-Testing moment. Dit was niet zo goed. Ik stond heel wat achter in vergelijking met de rest. Deze dag was dan ook een wake-up call binnen mijn project. Ook had ik heel wat feedback waar ik verder mee aan de slag kon gaan. 
+Testing moment. Dit was niet zo goed. Ik stond heel wat achter in vergelijking met de rest. Deze dag was dan ook een wake-up call binnen mijn project. Ook had ik heel wat feedback gekregen waar ik verder mee aan de slag kon gaan. 
 
 ## Algemene feedback 
 
@@ -296,7 +296,7 @@ Testing moment. Dit was niet zo goed. Ik stond heel wat achter in vergelijking m
 
 # Zaterdag 10/12
 
-Ik liet de app en votingscreen even voor wat het was en begon te animeren. Ik had nog geen visuals. Ik besloot om de eerste op zaterdag te maken. Het zou een begin zijn voor de visuals die nog zouden moeten volgen. Het idee was om de kleuren en symbooltjes van de 4 keuzemogelijkheden (songs) ook te gebruiken in mijn visuals. Op die zaterdag begon ik aan de paarse visual waar ook het logo van het wilde westen in voorkwam. 
+Ik liet de app en votingscreen even voor wat het was en begon te animeren. Ik had nog geen visuals. Ik besloot om de eerste visual op zaterdag te maken. Het zou een begin zijn voor de visuals die nog zouden moeten volgen. Het idee was om de kleuren en symbooltjes van de 4 keuzemogelijkheden (songs) ook te gebruiken in mijn motion graphics. Op die zaterdag begon ik aan de paarse visual waar ook het logo van het wilde westen in voorkwam. 
 
 
 ![visual 1](https://user-images.githubusercontent.com/91562795/208966281-2c4ada74-4d72-4aef-8ee3-5ce9e4a6d44e.png)
@@ -305,7 +305,8 @@ Ik liet de app en votingscreen even voor wat het was en begon te animeren. Ik ha
 
 Het was ook tijd om mijn app wat tot leven te brengen door middel van microanimaties. Ik begon op zondag met het animeren van de lyrics binnen de mobile app. Ook maakte ik nog enkele aanpassingen aan het kleurenpallet van mijn eerste visual. 
 
-<img width="393" alt="Screenshot 2022-12-21 at 18 26 16" src="https://user-images.githubusercontent.com/91562795/208966964-82eb8b43-911c-4bb5-9bce-4e4996b30429.png">
+<img width="399" alt="Screenshot 2022-12-21 at 19 00 05" src="https://user-images.githubusercontent.com/91562795/208973118-76678ec3-d4df-4998-8e54-0738fec61bdd.png">
+
 
 # Maandag 12/12 - Dinsdag 13/12 - Woensdag 14/12
 
@@ -318,10 +319,47 @@ Maandag en dinsdag spendeerde ik aan de animatie zelf. Woensdag maakte ik de UI 
 
 # Vrijdag 16/12
 
-Bij de mobile app was de lyrics al geanimeerd. Vrijdag was het tijd voor micro-animaties toe te voegen aan de onboarding van de app. Dit geeft een beter idee in hoe de app er daadwerkelijk zou gaan uitzien.   
+Bij de mobile app was de lyrics al geanimeerd. Vrijdag was het tijd voor micro-animaties toe te voegen aan de onboarding van de app. Dit geeft een beter idee in hoe de app er daadwerkelijk zou gaan uitzien. 
+
+# Zaterdag 17/12 - Zondag 18/12
+
+De eerste visual was reeds af, maar in totaal moesten er vier gemaakt worden. Zaterdag ging vlot. Ik maakte visual twee helemaal af en begon zelfs aan visual drie. Zondag werd deze uiteindelijk afgemaakt. Omdat er maandag een oefenpresentatie op het menu stond spendeerde ik de avond met het bundelen van mijn assets. Ook werd er een presentatie gemaakt. Deze was nog niet helemaal compleet maar het was belangrijk dat verhaallijn van mijn concept goed zat.
+
+![visual 2](https://user-images.githubusercontent.com/91562795/208970233-f9267006-179b-4909-b8f8-ffd09bc1ef05.png)
+
+![visual 3](https://user-images.githubusercontent.com/91562795/208970249-63b5ba62-22b0-479b-b6e8-b43b9ab04db2.png)
+
+# Maandag 19/12
+
+In de voormiddag maakte ik mijn slides af en oefende ik nog een aantal keer mijn presentatie. In de namiddag moest ik deze voor mijn coach en medeleerlingen presenteren. Hieruit kwam ook heel wat feedback.
+
+## Feedback oefenpresentatie
+
+* contactgegevens eerste en laatste slide
+* rick roll!
+* opbouw van karaoke is old school —> naar ui flow design ipv lyrics = beetje raar
+* meer process —> ook visuals —> nu direct eindresultaat
+* iteraties!
+
+# Dinsdag 20/12
+
+De laatste visual moest nog gemaakt worden! Ik spendeerde de voormiddag hieraan. In de namiddag maakte ik verschillende visual sequences door alle visuals achter elkaar te zetten. Ook bij de lyrics was dit nodig. In de avond begon ik aan het animeren van een demovideo die als laatste slide in mijn presentatie zou komen. 
+
+ 
+<img width="1435" alt="visual 4" src="https://user-images.githubusercontent.com/91562795/208971360-54d2f081-bdc5-46e3-bfc7-4d9f4566f0c1.png">
+
+ ## DEMOVIDEO
+
+<img width="1432" alt="Screenshot 2022-12-21 at 18 51 46" src="https://user-images.githubusercontent.com/91562795/208971564-58e434a4-4f70-4bd3-990b-ce397ecb2e2d.png">
+
+# Woensdag 21/12
+
+De laatste dag voor de deadline. Er moest nog een behance opgemaakt worden die het proces stap voor stap overloopt. De voormiddag spendeerde ik hieraan. In de namiddag waren het echt de laatste loodjes. Ik bundelde al mijn assets en het indienen kon beginnen. Ik zorgde ervoor da de bestanden allemaal mooi geordend zaten in verschillende folders en diende in.   
 
 
-https://user-images.githubusercontent.com/91562795/208968753-d82ceece-04e1-4b3e-aec0-823dab8328f0.mp4
+
+
+
 
 
 
