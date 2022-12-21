@@ -245,7 +245,7 @@ Cami:
 
 Het ging niet echt die dag. Ik besloot om eens een dag niks te doen. 
 
-# Zaterdag 2/12 - Zondag 3/12
+# Zaterdag 3/12 - Zondag 4/12
 
 Donderdag kreeg ik heel wat feedback op het expertloket. Het doel was om dit weekend al deze feedback te verwerken en mijn app aan te passen. Zaterdag was een moeilijke dag. Op design vlak kwam de eentonige kleur vaak terug. Ik zocht dus naar een tweede kleur voor mijn design. Dit was moeilijker dan gedacht. Ik wou ook heel het design niet omgooien en opnieuw beginnen. Heel zaterdag was ik met kleuren bezig. Heel wat experiment en layout aanpassingen. Maar niets werkte goed. 
 
@@ -267,12 +267,61 @@ Ik nam een stapje terug en dacht aan een andere aanpak. Nog een feedback puntje 
 
 Omdat maandag mijn pitch was voor de expert design, heb ik grotendeels mijn zondag hieraan gespendeerd.
 
+# Dinsdag 6/12
+
+Dinsdag begon ik te werken aan mijn votingscreen omdat mijn eerste versie niet echt goed was. Ook hier introduceerde ik de verschillende kleuren en experimenteerde met fotos van artiesten. Ik vond het moeilijk om de kleuren goed te kunnen laten matchen. 
+
+![Frame 8](https://user-images.githubusercontent.com/91562795/208964673-bb1ac316-54ca-4b2a-a098-08b141ab88cc.png)
+
+![Frame 15](https://user-images.githubusercontent.com/91562795/208964692-79337d70-e1c9-4819-8455-497e49e5d1bf.png)
 
 
 
 
+# Woensdag 7/12
+
+Woensdag was de dag voor het testing moment. Daarom wou ik al wat lyrics experimenten tonen. Ik animeerde een deel van de tekst van Just the two of us en testte het prototype op mijn gsm. Ook
+
+# Donderdag 8/12
+
+Testing moment. Dit was niet zo goed. Ik stond heel wat achter in vergelijking met de rest. Deze dag was dan ook een wake-up call binnen mijn project. Ook had ik heel wat feedback waar ik verder mee aan de slag kon gaan. 
+
+## Algemene feedback 
+
+* waar zijn de animaties --> zeker voor design focus
+* votingscreen moet uitnodigender
+* visuals asap aan beginnen
+* flow moet beter verpakt zijn --> veel losse delen
+* inhalen!
+
+# Zaterdag 10/12
+
+Ik liet de app en votingscreen even voor wat het was en begon te animeren. Ik had nog geen visuals. Ik besloot om de eerste op zaterdag te maken. Het zou een begin zijn voor de visuals die nog zouden moeten volgen. Het idee was om de kleuren en symbooltjes van de 4 keuzemogelijkheden (songs) ook te gebruiken in mijn visuals. Op die zaterdag begon ik aan de paarse visual waar ook het logo van het wilde westen in voorkwam. 
 
 
+![visual 1](https://user-images.githubusercontent.com/91562795/208966281-2c4ada74-4d72-4aef-8ee3-5ce9e4a6d44e.png)
+
+# Zondag 11/12
+
+Het was ook tijd om mijn app wat tot leven te brengen door middel van microanimaties. Ik begon op zondag met het animeren van de lyrics binnen de mobile app. Ook maakte ik nog enkele aanpassingen aan het kleurenpallet van mijn eerste visual. 
+
+<img width="393" alt="Screenshot 2022-12-21 at 18 26 16" src="https://user-images.githubusercontent.com/91562795/208966964-82eb8b43-911c-4bb5-9bce-4e4996b30429.png">
+
+# Maandag 12/12 - Dinsdag 13/12 - Woensdag 14/12
+
+Omdat de votingscreen nog steed niet goed zat besloot ik deze helemaal om te gooien. Ik besloot deze helemaal van begin tot eind te animeren en deed wat research naar motion graphics. Dit zou veel dynamischer en interactiever over komen. In de sequence komt elke lied om de beurt naar voor, waarna er een stukje van het lied wordt afgespeeld. Via de app zou je dan kunnen stemmen. Ook liet ik het vorige telsysteem achterwegen. De lijnen gaven niet echt een goede indruk van welk lied er meeste stemmen had, en al zeker niet hoeveel. 
+
+Maandag en dinsdag spendeerde ik aan de animatie zelf. Woensdag maakte ik de UI compleet. Ik animeerde de timer, de stem-counter en voegde geluid toe aan de animatie.
+
+
+<img width="1430" alt="Screenshot 2022-12-21 at 18 31 49" src="https://user-images.githubusercontent.com/91562795/208967919-fc9a069e-e164-4967-90bd-6d06e26f36aa.png">
+
+# Vrijdag 16/12
+
+Bij de mobile app was de lyrics al geanimeerd. Vrijdag was het tijd voor micro-animaties toe te voegen aan de onboarding van de app. Dit geeft een beter idee in hoe de app er daadwerkelijk zou gaan uitzien.   
+
+
+https://user-images.githubusercontent.com/91562795/208968753-d82ceece-04e1-4b3e-aec0-823dab8328f0.mp4
 
 
 
